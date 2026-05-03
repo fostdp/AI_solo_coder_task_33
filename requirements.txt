@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy>=2.0
+apscheduler
+requests
+pydantic>=2.0
+python-multipart
+cryptography
